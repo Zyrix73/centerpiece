@@ -1197,7 +1197,7 @@ export const blogPosts: BlogPost[] = [
     keywords: ['dark leaf vs blonde leaf shisha', 'hookah tobacco types', 'washed vs unwashed shisha', 'blonde leaf hookah', 'dark leaf hookah flavor', 'shisha leaf types explained', 'beginner vs experienced shisha'],
     publishDate: '2026-11-22',
     readTime: 6,
-    status: 'upcoming',
+    status: 'published',
     author: 'Mina',
     updatedDate: '2026-11-22',
     heroImage: 'https://images.pexels.com/photos/5191152/pexels-photo-5191152.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
