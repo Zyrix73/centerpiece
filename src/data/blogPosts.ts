@@ -1369,7 +1369,7 @@ export const blogPosts: BlogPost[] = [
     keywords: ['most popular hookah flavors', 'best hookah flavors 2026', 'trending shisha flavors', 'most smoked hookah flavors', 'top hookah flavors', 'popular shisha 2026', 'hookah flavor trends'],
     publishDate: '2026-11-29',
     readTime: 7,
-    status: 'upcoming',
+    status: 'published',
     author: 'Mina',
     updatedDate: '2026-11-29',
     heroImage: 'https://images.pexels.com/photos/5923508/pexels-photo-5923508.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
