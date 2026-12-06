@@ -1548,7 +1548,7 @@ export const blogPosts: BlogPost[] = [
     keywords: ['best hookah flavors for beginners', 'good hookah flavors for first time', 'easy shisha flavors', 'best hookah flavor', 'beginner hookah flavors', 'first hookah session flavors', 'approachable shisha'],
     publishDate: '2026-12-06',
     readTime: 6,
-    status: 'upcoming',
+    status: 'published',
     author: 'Mina',
     updatedDate: '2026-12-06',
     heroImage: 'https://images.pexels.com/photos/8755068/pexels-photo-8755068.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
