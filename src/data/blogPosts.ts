@@ -1754,7 +1754,7 @@ export const blogPosts: BlogPost[] = [
     keywords: ['how to clean hookah', 'hookah maintenance', 'cleaning shisha pipe', 'hookah care', 'hookah cleaning guide', 'maintain hookah pipe', 'clean hookah hose'],
     publishDate: '2026-12-13',
     readTime: 7,
-    status: 'upcoming',
+    status: 'published',
     author: 'Mina',
     updatedDate: '2026-12-13',
     heroImage: 'https://images.pexels.com/photos/4107134/pexels-photo-4107134.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
