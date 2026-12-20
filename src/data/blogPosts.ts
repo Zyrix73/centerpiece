@@ -1972,7 +1972,7 @@ export const blogPosts: BlogPost[] = [
     keywords: ['premium hookah lounge', 'what makes a good hookah lounge', 'best hookah lounge', 'hookah lounge quality', 'hookah lounge standards', 'premium shisha lounge', 'what to look for in a hookah lounge'],
     publishDate: '2026-12-20',
     readTime: 7,
-    status: 'upcoming',
+    status: 'published',
     author: 'Mina',
     updatedDate: '2026-12-20',
     heroImage: 'https://images.pexels.com/photos/5192317/pexels-photo-5192317.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
