@@ -2147,7 +2147,7 @@ export const blogPosts: BlogPost[] = [
     keywords: ['hookah etiquette', 'hookah rules', 'shisha etiquette', "hookah do's and don'ts", 'hookah culture rules', 'passing the hookah hose', 'hookah lounge tips'],
     publishDate: '2026-12-27',
     readTime: 5,
-    status: 'upcoming',
+    status: 'published',
     author: 'Mina',
     updatedDate: '2026-12-27',
     heroImage: 'https://images.pexels.com/photos/18258470/pexels-photo-18258470.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
